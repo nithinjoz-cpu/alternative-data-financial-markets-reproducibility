@@ -1,0 +1,20 @@
+{
+  "title": "Alternative Data in Financial Markets: A Reproducible Scientometric Review",
+  "upload_type": "software",
+  "description": "Reproducibility materials for a scientometric review of research on alternative data in financial markets. The repository contains Python scripts, documentation, and derived analytical outputs. The Scopus export used to construct the fixed 171-record corpus is not redistributed; users must obtain and provide their own lawfully accessible export.",
+  "creators": [
+    {
+      "name": "Jose, Nithin",
+      "affiliation": "St. Joseph's College (Autonomous), Devagiri, Kozhikode, India",
+      "orcid": "0000-0001-5731-9934"
+    }
+  ],
+  "keywords": [
+    "alternative data",
+    "financial markets",
+    "scientometrics",
+    "bibliometric analysis",
+    "Python",
+    "reproducible research"
+  ]
+}
