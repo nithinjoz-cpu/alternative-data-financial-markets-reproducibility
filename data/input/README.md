@@ -1,0 +1,1 @@
+Place your authorised local copy of `Stage6_Final_171_Corpus_KeywordCleaned.csv` in this folder. The raw Scopus export is excluded from version control by default; check licensing before any redistribution.
