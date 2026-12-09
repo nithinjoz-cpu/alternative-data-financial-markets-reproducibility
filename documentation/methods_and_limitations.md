@@ -25,3 +25,10 @@ This repository supports a Scopus-based scientometric review using a fixed 171-r
 3. Regenerate all manuscript tables and figures from the fixed CSV.
 4. Verify all figures against tables and manuscript statements.
 5. Review data redistribution permissions before public release.
+
+
+## Author identity matching limitation
+Author full-name strings and Scopus Author ID strings are split on semicolons and paired by position only when the two lists have equal lengths. Records with unequal list lengths are excluded from ID-linked productivity and co-authorship calculations and exported to `outputs/tables/author_name_id_mismatch_review.csv`. This is a conservative safeguard, not a resolution of author identity. The excluded records must be manually reconciled before claiming a complete author network.
+
+## Implemented versus pending analyses
+The current scripts implement corpus validation, annual publication and citation summaries, conservative source productivity, author-ID productivity/co-authorship, separate author/index keyword frequency, author-keyword co-occurrence, and affiliation export for manual review. They do not yet reproduce abstract-level thematic coding, Bradford/Lotka fitting, definitive source harmonisation, institution analysis, or a complete country collaboration analysis. These must be described as pending or separately documented, not as outputs of the current automated workflow.
