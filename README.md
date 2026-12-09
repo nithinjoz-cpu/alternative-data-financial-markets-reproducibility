@@ -6,7 +6,7 @@ Reproducibility workspace for the manuscript **“Alternative Data in Financial 
 - 171 Scopus records; 171 unique EIDs.
 - Publication years: 2014–2026; 2026 is partial coverage through 8 December 2026.
 - Document types: 89 articles, 77 conference papers and 5 reviews.
-- The corpus is a fixed analytical boundary. Do not add or remove records in this workflow.
+- The corpus is a fixed analytical boundary. Do not add or remove records in this workflow. The validation script stops if any predefined boundary check fails.
 
 ## Important data-access note
 The Scopus export may be subject to database licensing and redistribution restrictions. The repository therefore does **not** include the raw Scopus CSV. Place your authorised local copy at:
@@ -25,11 +25,11 @@ Do not commit this file to a public GitHub repository unless you have confirmed 
 5. Review outputs in `outputs/tables/` and `outputs/figures/`.
 
 ## Scripts
-- `validate_corpus.py`: checks row count, unique EIDs, year range, document types, abstracts and key fields.
+- `validate_corpus.py`: enforces the fixed 171-record boundary, EID uniqueness, year range, document-type counts, DOI count, abstract completeness and affiliation completeness.
 - `publication_profile.py`: generates annual publication counts, document-type summary, citation summary and an annual-output chart.
 - `keyword_profile.py`: analyses author keywords and index keywords separately. It does not merge the two vocabularies.
 - `source_analysis.py`: produces conservative source productivity and a source-title variant review file; no speculative journal harmonisation.
-- `author_analysis.py`: builds author productivity and co-authorship from Scopus Author IDs, with name/ID mismatches excluded for review.
+- `author_analysis.py`: builds author productivity and co-authorship from Scopus Author IDs; records with mismatched author-name/ID list lengths are excluded and exported to `author_name_id_mismatch_review.csv`.
 - `keyword_network.py`: creates a GraphML author-keyword co-occurrence network using a minimum document frequency of three.
 - `country_affiliation_review.py`: exports affiliations for documented country harmonisation; it does not guess country identities.
 - `run_all.py`: executes the configured workflows in sequence.
@@ -44,5 +44,5 @@ Do not commit this file to a public GitHub repository unless you have confirmed 
 - Institution names require harmonisation before definitive institutional rankings.
 - Reference parsing requires a validated parser; semicolon splitting is not a valid reference parser.
 
-## Citation
+## Current reproducibility status\nThe scripts reproduce the validation, annual output, document-type and citation summaries, conservative source productivity, author-ID productivity/co-authorship, separate keyword frequency tables, and the author-keyword co-occurrence network. Abstract-level thematic coding, Bradford/Lotka fitting, full source-title harmonisation, institution analysis and complete country analysis are not yet automated in this repository. Do not treat those manuscript analyses as independently reproduced by this script bundle.\n\n## Citation
 A Zenodo DOI should be added here after a public release has been created and archived. Do not invent a DOI before publication.
