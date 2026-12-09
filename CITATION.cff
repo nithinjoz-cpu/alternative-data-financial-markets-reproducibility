@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying analysis materials, please cite the archived release."
+title: "Alternative Data in Financial Markets: A Reproducible Scientometric Review"
+abstract: "Reproducibility materials for a scientometric review of research on alternative data in financial markets. The repository contains Python scripts, documentation, and derived analytical outputs. The Scopus export used to construct the fixed 171-record corpus is not redistributed; users must obtain and provide their own lawfully accessible export."
+type: software
+authors:
+  - family-names: Jose
+    given-names: Nithin
+    name-suffix: " "
+    affiliation: "St. Joseph's College (Autonomous), Devagiri, Kozhikode, India"
+    orcid: "https://orcid.org/0000-0001-5731-9934"
