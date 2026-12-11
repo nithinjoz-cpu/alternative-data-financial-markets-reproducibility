@@ -5,7 +5,7 @@ INPUT=ROOT/"data/input/Stage6_Final_171_Corpus_KeywordCleaned.csv"
 OUT=ROOT/"outputs/tables"; OUT.mkdir(parents=True,exist_ok=True)
 def main():
     df=pd.read_csv(INPUT,low_memory=False)
-    df["Source title (raw)"]=df["Source title"].fillna("").astype(str).str.replace(r"\\s+"," ",regex=True).str.strip()
+    df["Source title (raw)"]=df["Source title"].fillna("").astype(str).str.replace(r"\s+"," ",regex=True).str.strip()
     df["Source title (normalised)"]=df["Source title (raw)"].str.casefold()
     source=(df.groupby("Source title (normalised)").agg(
         Documents=("EID","nunique"),
