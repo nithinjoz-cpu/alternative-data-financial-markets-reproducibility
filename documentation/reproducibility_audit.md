@@ -70,7 +70,7 @@ The 171-record analytical corpus remains frozen; this limitation concerns its hi
 
 ## Verification environment
 
-The repository workflow was executed from a clean extracted copy of the repository archive using the authorised local CSV. The following environment was used for this verification run:
+The earlier local v2 repository ZIP was executed from a clean extracted copy using the authorised local CSV. That archive predates the latest GitHub default-branch documentation and source-analysis patch. The run therefore verifies the scripts contained in the earlier v2 ZIP, **not the current GitHub default branch as one coherent snapshot**. The current default-branch files were individually inspected after the edits, but a fresh end-to-end run of that exact GitHub snapshot remains outstanding. The following environment was used for the v2 verification run:
 
 - Python 3.13.5
 - pandas 2.2.3
