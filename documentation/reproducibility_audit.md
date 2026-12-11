@@ -70,7 +70,7 @@ The 171-record analytical corpus remains frozen; this limitation concerns its hi
 
 ## Verification environment
 
-The earlier local v2 repository ZIP was executed from a clean extracted copy using the authorised local CSV. That archive predates the latest GitHub default-branch documentation and source-analysis patch. The run therefore verifies the scripts contained in the earlier v2 ZIP, **not the current GitHub default branch as one coherent snapshot**. The current default-branch files were individually inspected after the edits, but a fresh end-to-end run of that exact GitHub snapshot remains outstanding. The following environment was used for the v2 verification run:
+A refreshed local v3 package was assembled using the currently inspected GitHub script versions, the updated README and methods documentation, and the reproducibility audit. The authorised local CSV was supplied only during testing and then removed from the package. The full configured workflow completed successfully in this refreshed local snapshot. The exact GitHub repository itself was inspected file by file; the v3 package is the downloadable tested snapshot. The following environment was used for the v3 verification run:
 
 - Python 3.13.5
 - pandas 2.2.3
@@ -89,3 +89,6 @@ The corpus-validation script passed its predefined checks, and the configured sc
 5. Pin the final Python/package environment and record the repository commit and input checksum for the archival run.
 6. Resolve the repository licence and data redistribution conditions. No open-source licence has been selected; public GitHub visibility does not grant reuse permission.
 7. Create a GitHub release and Zenodo archive only after the contents, licence and metadata are ready. Do not cite a DOI until it exists.
+
+
+**v3 package SHA-256:** `f49d31da766ee8c37ef7ee0f2f46302e219342114ee4f8f3fdde3a76c51e2c97`
